@@ -1,4 +1,4 @@
-# ALAKNANDA v1.4.2
+# ALAKNANDA v1.4.3
 
 **A Chromium-based safe browsing interface with an integrated website security audit terminal.**
 
